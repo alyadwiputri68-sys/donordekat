@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 13+ wajib minta izin untuk menampilkan notifikasi -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".DonorDekatApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DonorDekat">
+
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DonorDekat.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:theme="@style/Theme.DonorDekat.NoActionBar" />
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:label="Daftar Akun" />
+
+        <activity android:name=".ui.user.MainActivity" />
+        <activity
+            android:name=".ui.user.CreateRequestActivity"
+            android:label="Buat Permintaan Donor" />
+        <activity
+            android:name=".ui.user.MyRequestsActivity"
+            android:label="Permintaan Saya" />
+        <activity
+            android:name=".ui.user.NotificationsActivity"
+            android:label="Notifikasi Donor" />
+        <activity
+            android:name=".ui.user.ProfileActivity"
+            android:label="Profil Saya" />
+
+        <activity
+            android:name=".ui.admin.AdminActivity"
+            android:label="Admin DonorDekat" />
+
+        <activity
+            android:name=".ui.detail.RequestDetailActivity"
+            android:label="Detail Permintaan" />
+    </application>
+</manifest>
